@@ -1,4 +1,5 @@
 Makecode Arcade Game Console(MAGC)  
+![image](https://github.com/pondahai/makecode_arcade_console/assets/7918732/43ae8128-0ce5-47d2-abda-0e90b4f3af5e)
   
 這部遊戲可以做到：  
 1.遊玩makecode arcade遊戲  
